@@ -1,0 +1,14 @@
+{
+  // Help the language server find local packages and modules
+  "python.analysis.extraPaths": [
+    "./"
+  ],
+
+  // Improve library type inference (may increase indexing time)
+  "python.analysis.useLibraryCodeForTypes": true,
+  "python.analysis.packageIndexDepth": 3,
+  "python.analysis.typeCheckingMode": "basic",
+
+  // Optional: make sure Pylance is used if available
+  "python.languageServer": "Pylance"
+}
